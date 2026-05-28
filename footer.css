@@ -1,0 +1,46 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI";
+}
+body{
+  margin: 20px;
+}
+footer{
+  margin: 0px 20px 20px 20px;
+  padding: 30px;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+  width: calc(100% - 40px);
+  position: fixed;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  border-radius: 0px 0px 20px 20px;
+  background-color: rgb(61, 61, 56);
+  color: rgb(146, 146, 146);
+  font-size: small;
+  grid-template-areas:
+   "head",
+   "middle",
+   "bottom"
+  ;
+}
+footer a{
+  text-decoration: none;
+  color:rgb(61, 61, 56);
+}
+.head{
+  grid-area: "head";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.body{
+  display: grid;
+  grid-template-areas: "left", "middle", "right";
+  gap: 20px;
+}

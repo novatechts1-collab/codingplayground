@@ -120,20 +120,28 @@ footer a{
   gap: 10px;
 }
 #email{
-  margin: 6px;
-    border: 2px solid rgb(126, 124, 90);
-    border-radius: 5px;
-    background-color: #f9f9f9;
+  background-color: rgb(228, 228, 228);
+  border: none;
+  border-radius: 10px 0px 10px 0px;
     font-size: 14px;
     cursor: pointer;
-    transition: all 0.3s ease;
 }
+#email:hover{
+transform: scale(1.05);
+transition: ease  0.5s;
+}
+
 .submit{
-  padding: 8px;
+  padding: 6px;
   background:linear-gradient(135deg, rgb(126, 124, 90), #49402b) ;
   border: none;
+  border-radius: 10px 0px 10px 0px;
   color: #fff;
   cursor: pointer;
+}
+.submit:hover{
+transform: scale(1.1);
+transition: ease  0.5s;
 }
 
 

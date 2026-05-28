@@ -9,7 +9,7 @@ body{
 }
 footer{
   margin: 0px 20px 20px 20px;
-  padding: 30px;
+  padding: 100px;
   bottom: 0;
   left: 0;
   z-index: 0;
@@ -23,24 +23,102 @@ footer{
   background-color: rgb(61, 61, 56);
   color: rgb(146, 146, 146);
   font-size: small;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
   grid-template-areas:
-   "head",
-   "middle",
-   "bottom"
+   "head"
+   "body"
+   "tail"
+   
   ;
 }
 footer a{
   text-decoration: none;
-  color:rgb(61, 61, 56);
+  color:rgb(146, 146, 146);
 }
 .head{
-  grid-area: "head";
+  grid-area: head;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 .body{
   display: grid;
-  grid-template-areas: "left", "middle", "right";
+  grid-area: body;
+  justify-content: center;
+  grid-template-columns: 33.3% 33.3% 33.3%;
+  grid-template-rows: 1fr;
+  grid-template-areas: "pawn1 pawn2 pawn3";
   gap: 20px;
+}
+
+.left, .middle, .right{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+  height: 100%;
+  box-sizing: border-box;
+}
+.left{
+  align-items: center;
+  justify-content: center;
+  
+  grid-area: pawn1;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-areas: 
+  "one two"
+  "three four"
+  "five six";
+  text-align: left;
+}
+.item1{
+  grid-area: one;
+}
+.item2{
+  grid-area: two;
+}
+.item3{
+  grid-area: three;
+}
+.item4{
+  grid-area: four;
+}
+.item5{
+  grid-area: five;
+}
+.item6{
+  grid-area: six;
+}
+
+
+
+
+
+
+
+.middle{
+  grid-area: pawn2;
+  border: 1px solid gray;
+  border-width: 0px 0px 0px 1px;
+}
+.right{
+  grid-area: pawn3;
+  border: 1px solid gray;
+  border-width: 0px 0px 0px 1px;
+}
+
+
+
+
+
+.bottom{
+  grid-area: tail;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }

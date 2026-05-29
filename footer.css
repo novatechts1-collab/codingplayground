@@ -154,3 +154,23 @@ transition: ease  0.5s;
   padding: 10px;
   margin: 10px;
 }
+@media(max-width: 800px){
+  footer{
+ gap: 10px;
+  }
+  .body{
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-areas: 
+  "pawn1"
+  "pawn2"
+  "pawn3"
+  ;
+}
+.middle, .right{
+  border-width: 1px 0px 0px 0px;
+}
+.left{
+margin: 10px;
+}
+}

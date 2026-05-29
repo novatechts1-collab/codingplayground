@@ -1,8 +1,7 @@
 *{
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  font-family: "Segoe UI";
+  
 }
 body{
   margin: 20px;
@@ -20,11 +19,35 @@ footer{
   align-items: center;
   justify-content: center;
   border-radius: 0px 0px 20px 20px;
-  background-color: rgb(61, 61, 56);
-  color: rgb(146, 146, 146);
+  background-color:#2B2421;
+  color: #F7F4EF;
   font-size: small;
 }
 footer a{
+  color: #EAE6DF;
+  transition: color 0.2s ease-in-out;
   text-decoration: none;
-  color:rgb(146, 146, 146);
+}
+footer a:hover{
+  color: #817447;
+  CURSOR: pointer;
+}
+footer i{
+  font-size: 35px;
+  color: #EAE6DF;
+  margin-right: 15px;
+  transition: color 0.2s ease-in-out;
+  text-decoration: none;
+}
+footer i:hover{
+  color: #D4AF37;
+  CURSOR: pointer;
+}
+.head, .icons, .links, .bottom{
+  display: flex;
+  padding: 5px;
+  margin: 3px;
+}
+.links{
+  gap: 10px;
 }

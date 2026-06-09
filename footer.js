@@ -1,6 +1,25 @@
-const userSelection = document.getElementById("dept");
- var selectedValue = userSelection;
+// 1. All imports MUST be at the very top
+import { departmentRegistry } from "./registry.js";
 
-document.addEventListener("input", function(){
-  alert(userSelection);
+// 2. Then your variables and functions
+const userSelection = document.querySelector("#dept");
+
+async function processEligibility(selectedDept, userData) {
+    const loadDeptLogic = departmentRegistry[selectedDept];
+    if (!loadDeptLogic) {
+        console.error("Error: Department not found in registry");
+        return;
+    }
+    const module = await loadDeptLogic();
+    console.log(module)
+    const result = module.analyse(userData);
+    console.log(result);
+}
+
+// 3. Finally, your event listeners
+userSelection.addEventListener("change", (event) => {
+    const selectedDept = event.target.value;
+    console.log("Selected:", selectedDept);
+    const userData = { utmeScore: 250 };
+    processEligibility(selectedDept, userData);
 });

@@ -11,23 +11,49 @@ body{
   align-items: center;
   justify-content: center;
 }
-.box{
-  width: 300px;
-  padding: 10px;
-  margin: 10px;
-  align-items: center;
-  justify-content: center;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  border: 0px solid black;
-  border-radius: 10px;
-  box-shadow: 1px 1px 5px 2px grey;
+.box {
+    width: 350px;           /* Slightly wider for comfort */
+    padding: 25px;
+    margin: 40px auto;      /* Center the box */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;              /* Adds consistent space between all items */
+    background: #ffffff;    /* Clean white background */
+    border-radius: 12px;    /* Softer, modern corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Softer, wider shadow */
+    border: 1px solid #e0e0e0;
 }
-#dept{
-  padding: 8px;
-  border-radius: 5px 10px 5px 10px;
-  border-style: inset;
+
+/* Style the labels to make them look professional */
+.box label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+/* Style the button to pop */
+#btn {
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+#btn:hover {
+    background-color: #0056b3;
+}
+
+/* Style the results area to stand out */
+#results {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    text-align: center;
 }
 footer{
   margin: 0px 20px 20px 20px;

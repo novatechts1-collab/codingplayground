@@ -23,3 +23,10 @@ userSelection.addEventListener("change", (event) => {
     const userData = { utmeScore: 250 };
     processEligibility(selectedDept, userData);
 });
+window.addEventListener("eligibility-updated-eng", (event) => {
+  const span = document.querySelector("#eligiblity");
+  if(span)
+  {span.textContent = event.detail.message;
+    console.log(message)
+  }
+})

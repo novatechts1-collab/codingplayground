@@ -1,10 +1,10 @@
-import { checkUnilagEngineering } from "./departments/unilag_engr";
-import { checkUnilagLaw } from "./departments/unilag_law";
-import { checkUiLaw } from "./departments/ui_law";
-import { checkUiEngineering } from "./departments/ui_engr";
+import { checkUnilagEngineering } from "departments/unilag_engr.js";
+import { checkUnilagLaw } from "departments/unilag_law.js";
+import { checkUiLaw } from "departments/ui_law.js";
+import { checkUiEngineering } from "departments/ui_engr.js";
 
-import { calculateUnilagAggregate } from "./schools/unilag";
-import { calculateUiAggregate } from "./schools/ui";
+import { calculateUnilagAggregate } from "schools/unilag.js";
+import { calculateUiAggregate } from "schools/ui.js";
 
 export const deptRegistry = {
   "unilag_engineering": checkUnilagEngineering,

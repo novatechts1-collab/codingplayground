@@ -13,7 +13,7 @@ btn.addEventListener("click", () => {
   console.log(subjectData, school, dept);
   const key = "${school}_${dept}"
   if(deptRegistry[key]){
-    const isAllRight = deptRegistry[key];
+    const isAllRight = deptRegistry[key](subjectData);
     if (isAllRight) {
       console.log("Subject Combo is right")
     }

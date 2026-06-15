@@ -14,7 +14,7 @@ body{
 .box {
     width: 350px;           /* Slightly wider for comfort */
     padding: 25px;
-    margin: 40px auto;      /* Center the box */
+    margin: 40px;      /* Center the box */
     display: flex;
     flex-direction: column;
     gap: 15px;              /* Adds consistent space between all items */
@@ -43,9 +43,6 @@ body{
     transition: background 0.3s;
 }
 
-#btn:hover {
-    background-color: #0056b3;
-}
 
 /* Style the results area to stand out */
 #results {
@@ -58,11 +55,9 @@ body{
 footer{
   margin: 0px 20px 20px 20px;
   padding: 10px;
-  bottom: 0;
-  left: 0;
-  z-index: 0;
+  
   width: calc(100% - 40px);
-  position: fixed;
+  position: sticky;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -99,4 +94,8 @@ footer i:hover{
 }
 .links{
   gap: 10px;
+}
+select{
+  padding: 10px;
+ color: #817447;
 }

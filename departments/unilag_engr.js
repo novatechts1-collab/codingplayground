@@ -1,10 +1,7 @@
-
-
-export default function runEngineering(userData) {
-  const requiredSubjects = ["maths", "english"];
-  const userSubjects = subjectData;
+export const checkUnilagEngineering = (userData) => {
+  const requiredSubjects = ["math", "eng"];
   const isEligible = requiredSubjects.every(subject => 
-    subjectData.includes(subject)
+    userData.includes(subject)
   );
   return isEligible;
-}
+};

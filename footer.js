@@ -11,11 +11,16 @@ btn.addEventListener("click", () => {
   const subjectData = JSON.parse(toStringSub);
 
   console.log(subjectData, school, dept);
-  const key = "${school}_${dept}"
+  const key = `${school}_${dept}`;
+  console.log(key);
   if(deptRegistry[key]){
     const isAllRight = deptRegistry[key](subjectData);
+    console.log(isAllRight)
     if (isAllRight) {
       console.log("Subject Combo is right")
+    }
+    else {
+      console.log("Subject Combo is wrong")
     }
   }
 })
